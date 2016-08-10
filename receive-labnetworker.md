@@ -7,7 +7,7 @@ Receive-LABNetworker -nw_ver nw9011 -Destination C:\sources -unzip -arch win_x64
 to get help on Parameters, use get-help -Parameter [parametername] 
 ##Example for Parameter _nw_ver
 ```Powershell
-Get-Help Receive-LABNetworker -Parameter nw_ver  
+Get-Help Receive-LABNetworker -Parameter _nw_ver_  
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/8255007/17546815/323839c2-5ee4-11e6-88fa-a5c9e3d37542.png)
