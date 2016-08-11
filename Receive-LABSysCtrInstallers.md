@@ -1,6 +1,7 @@
 ##about
 retrieves system center eval versions along with prerequirements
-
+all required prereqs like sqlcmdln, netframework and waik will be downloaded if not found in destination.
+download/extraction of waik may take a while, do not Interrupt the waik download
 
 ##EXAMPLE Receive scvmm 2012r2 eval and unzip packages
 ```Powershell
